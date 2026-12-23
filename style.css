@@ -1,0 +1,182 @@
+body {
+  background-color: rgb(60, 59, 59);
+}
+.status {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  font-size: 60px;
+  flex-direction: column;
+  width: fit-content;
+  margin: 0 auto;
+}
+#container {
+  margin: auto;
+  position: relative;
+  height: 180px;
+  width: 100%;
+  max-height: 30%;
+  background-color: black;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid aliceblue;
+}
+#chaserBox {
+  background-color: white;
+  color: black;
+  height: 180px;
+  width: 30%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#chaserBox div {
+  width: 100%;
+}
+
+#leftCircle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: aqua;
+  height: 180px;
+  width: 200px;
+  border-radius: 50%;
+  z-index: 50;
+}
+#rightCircle {
+  display: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: aqua;
+  height: 180px;
+  width: 200px;
+  border-radius: 50%;
+  z-index: 50;
+}
+.gameButtons {
+  display: flex;
+  justify-content: space-between;
+}
+.gameButtons #startButton:hover {
+  background-color: rgb(60, 59, 59);
+}
+.gameButtons #restartButton:hover {
+  background-color: rgb(60, 59, 59);
+}
+#startButton {
+  background-color: black;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: aqua;
+  font-size: 20px;
+  cursor: pointer;
+  border: 1px solid white;
+  border-radius: 3px;
+}
+#restartButton {
+  background-color: black;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: aqua;
+  font-size: 20px;
+  cursor: pointer;
+  border: 1px solid white;
+  border-radius: 3px;
+}
+#timerText {
+  color: white;
+  font-size: 20px;
+}
+.levels {
+  background-color: black;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  color: aqua;
+  font-size: 20px;
+  cursor: pointer;
+  border: 1px solid white;
+  border-radius: 3px;
+}
+@keyframes floatUp {
+  0% {
+    opacity: 1;
+    transform: translate(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+}
+.popUpAnimation {
+  position: absolute;
+  font-size: 30px;
+  font-weight: bold;
+  animation: floatUp 2s ease-out forwards;
+}
+.status #score {
+  width: fit-content;
+  margin: 0 auto;
+}
+#scoreDisplay {
+  width: fit-content;
+}
+#overlay {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 35%;
+  height: 35%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  border-radius: 5px;
+  transform: translate(-50%, -50%);
+}
+#mainMessage {
+  font-size: 100%;
+}
+#closeButton {
+  top: 10px;
+  right: 15px;
+  position: absolute;
+  background-color: white;
+  border: 3px solid aliceblue;
+  cursor: pointer;
+}
+.decisionButton {
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  gap:20px;
+  width: 100%;
+  align-items: center;
+  background-color:black;
+  border-radius: 2px;
+  cursor: pointer;
+}
+#modalBox {
+  background-color: black;
+  padding: 15px;
+  width: 72%;
+  border-radius: 20px;
+  position: relative;
+  text-align: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  color: aqua;
+}

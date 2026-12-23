@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="gameButtons">
+      <button id="startButton">Play</button>
+      <select class="levels" id="dropDown">
+        <option class="levels" value="normal">Normal</option>
+        <option class="levels" value="medium">Medium</option>
+        <option class="levels" value="high">High</option>
+      </select>
+      <button id="restartButton">Restart</button>
+    </div>
+    <p id="timerText">
+      Timer:<span id="minutes">00</span>:<span id="seconds">00</span>
+    </p>
+    <div class="status">
+      <div id="scoreDisplay">Your Score</div>
+      <div id="score">0</div>
+    </div>
+
+    <div id="container">
+      <div id="leftCircle"></div>
+      <div id="chaserBox"><div>click me to chase!</div></div>
+      <div id="rightCircle"></div>
+    </div>
+    <div id="overlay">
+      <div id="modalBox">
+        <button id="closeButton">&times;</button>
+        <h2 id="mainMessage">Game Over</h2>
+        <p id="actionMessage">Play Again!</p>
+        <div class="decisionButton">
+        <button id="YesButton" >YES</button>
+        <button id="NoButton" >NO</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
